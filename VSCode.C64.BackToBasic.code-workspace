@@ -1,0 +1,22 @@
+{
+    "folders": [
+		{
+			"path": "."
+		}
+    ],
+	"settings": {
+        "files.autoSave": "afterDelay",
+        "editor.acceptSuggestionOnEnter": "off",
+        "editor.fontSize": 22,
+        "files.associations": {
+            "*.asm": "kickassembler"
+		},
+		"kickassembler.emulator.runtime": "E:\\MyEmulators\\GTK3VICE-3.9\\bin\\x64sc.exe",
+    "kickassembler.emulator.options": "-autostartprgmode 1 -autostart ${kickassembler:buildFilename} -moncommands ${kickassembler:viceSymbolsFilename}",
+    "kickassembler.assembler.option.outputDirectory": "Bin",
+    "kickassembler.assembler.jar": "E:\\MyData\\DeskTop\\Retro\\C64\\KickAssembler\\KickAss_5.24.jar",
+    "kickassembler.assembler.option.cfgfile": "E:\\MyData\\DeskTop\\Retro\\C64\\KickAssembler\\KickAss.cfg",
+    "kickassembler.java.runtime": "C:\\Program Files\\Microsoft\\jdk-21.0.6.7-hotspot\\bin\\java.exe",
+    "kickassembler.debugger.runtime": "E:\\MyData\\DeskTop\\Retro\\C64\\C64Debugger.exe.64.58.4.exe"
+	}
+}
